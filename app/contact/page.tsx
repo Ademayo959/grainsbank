@@ -56,7 +56,7 @@ export default function ContactPage() {
             <div className="mt-6 max-md:mt-4">
               <p className="text-black/70">Whatsapp (fastest)</p>
               <p className="text-[2rem] max-md:text-[1.5rem] font-geist">Chat with our team</p>
-              <p className="text-black/70">+234 800 0000 0000</p>
+              <p className="text-black/70">+234 810 9992 384</p>
             </div>
             <div>
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
@@ -68,7 +68,7 @@ export default function ContactPage() {
             <div className="mt-6 max-md:mt-4">
               <p className="text-black/70">Phone</p>
               <p className="text-[2rem] max-md:text-[1.5rem] font-geist">Call us</p>
-              <p className="text-black/70">+234 800 0000 0000</p>
+              <p className="text-black/70">+234 810 9992 384</p>
             </div>
             <div>
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
@@ -80,7 +80,8 @@ export default function ContactPage() {
             <div className="mt-6 max-md:mt-4">
               <p className="text-black/70">Email</p>
               <p className="text-[2rem] max-md:text-[1.5rem] font-geist">Write to us</p>
-              <p className="text-black/70">hello@grainsbank.com</p>
+              <p className="text-black/70">beegreat@grainsbank.org</p>
+              <p className="text-black/70">bulama@grainsbank.org</p>
             </div>
             <div>
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
@@ -92,7 +93,7 @@ export default function ContactPage() {
             <div className="mt-6 max-md:mt-4">
               <p className="text-white/70">Office</p>
               <p className="text-[2rem] max-md:text-[1.5rem] font-geist">Visit us</p>
-              <p className="text-white/70">Office address, City, Nigeria. Mon-Fri, 8am-5pm WAT</p>
+              <p className="text-white/70">64 Otukpo Road, High Level, Makurdi, Benue State, Nigeria. Mon-Fri, 8am-5pm WAT</p>
             </div>
             <div>
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
